@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="arquivo.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="info">
+<label>Nome</label>
+<input type="nome" placeholder="" id="nome" maxlength="14"> 
+
+<label>Endereço</label>
+<input type="end" placeholder="" id="endereco" maxlength="100">
+
+<label>CEP</label>
+<input type="cep" id="cep" oninput=mascara_cep() maxlength="10">
+
+<label>CPF</label>
+<input type="cpf" id="cpf" oninput=mascara_cpf() maxlength="14">
+
+<label>Tel</label>
+<input type="tel" placeholder="(31)99999-9999" id="telefone"  oninput=mascara_telefone() maxlength="14">
+
+<label>CNPJ</label>
+<input type="cnpj" id="cnpj" oninput=mascara_cnpj() maxlength="14">
+
+<label for="dinheiro"> R$ </label>
+<input type="text" placeholder="R$" id="dinheiro"  onkeyup=moeda(this) >
+
+<label>CÓDIGO</label>
+<input type="codigo" id="codigo" oninput=mascara_codigo() maxlength="14">
+<a href="index2.html" class="botao">Enviar</a>
+</div>
+</body>
+</html>
